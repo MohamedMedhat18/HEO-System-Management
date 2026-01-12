@@ -1,0 +1,18 @@
+HEO Invoice Management System
+Version: 1.0.0
+Build Date: 2025-11-27 08:28:16
+Python: 3.8+
+
+Components:
+- Streamlit Web Application
+- SQLite Database
+- PDF Generation (ReportLab)
+- Arabic Text Support
+- Business Day Calculator
+- Invoice Status Management
+
+Default Credentials:
+Username: admin
+Password: admin123
+
+For support and documentation, see DEPLOYMENT_GUIDE.md

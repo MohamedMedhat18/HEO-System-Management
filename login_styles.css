@@ -1,0 +1,135 @@
+/* Modern Professional Login Page Styles */
+
+/* Hide Streamlit Elements */
+#MainMenu, footer, header {visibility: hidden !important;}
+[data-testid="stSidebar"], [data-testid="stDecoration"] {display: none !important;}
+
+/* Full Screen Background Gradient */
+.stApp {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.main {
+    background: transparent !important;
+    padding: 0 !important;
+}
+
+.block-container {
+    max-width: 420px !important;
+    margin: 0 auto !important;
+    padding: 2rem 1rem !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+}
+
+/* Login Card - Glass Effect */
+.login-card {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    padding: 3rem 2.5rem !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.2) inset !important;
+    animation: fadeInUp 0.6s ease-out !important;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo */
+.login-logo {
+    width: 80px !important;
+    height: 80px !important;
+    background: white !important;
+    border-radius: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 auto 1.5rem !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Title */
+.login-title {
+    color: white !important;
+    font-size: 1.75rem !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    margin: 0 0 0.5rem 0 !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+.login-subtitle {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 0.9rem !important;
+    text-align: center !important;
+    margin: 0 0 2rem 0 !important;
+}
+
+/* Input Fields */
+.stTextInput > div > div > input {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 0.9rem 1rem !important;
+    font-size: 0.95rem !important;
+    color: #2d3748 !important;
+    transition: all 0.3s ease !important;
+}
+
+.stTextInput > div > div > input:focus {
+    background: white !important;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3) !important;
+    transform: translateY(-2px) !important;
+}
+
+.stTextInput > label {
+    color: white !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Login Button */
+.stButton > button {
+    width: 100% !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 0.9rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4) !important;
+    transition: all 0.3s ease !important;
+    margin-top: 1.5rem !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.5) !important;
+}
+
+/* Alerts */
+.stAlert {
+    border-radius: 12px !important;
+    margin-top: 1rem !important;
+    border: none !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Footer */
+.login-footer {
+    text-align: center !important;
+    margin-top: 2rem !important;
+    padding-top: 1.5rem !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-size: 0.8rem !important;
+}
